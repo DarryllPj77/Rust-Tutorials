@@ -1,0 +1,8 @@
+# Rust build output
+**/target/
+*.exe
+*.pdb
+
+# Local editor settings
+.vscode/
+.idea/
