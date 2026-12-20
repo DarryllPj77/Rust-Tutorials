@@ -58,5 +58,5 @@ fn main() {
     let int_input:i64 = input.trim().parse().unwrap();
 
     println!("{}", int_input + 2);
-
+    println!("Hotdog")
 }
