@@ -1,6 +1,0 @@
-[package]
-name = "rust_banking_system"
-version = "0.1.0"
-edition = "2021"
-description = "A simple terminal-based banking system written in Rust using only the standard library."
-
